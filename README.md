@@ -4,6 +4,10 @@
 
 This is an XML patch in the [VI-Patch](https://github.com/ZiZc3/VI-Patch) format. You don't need a PC, a payload or a menu while you play.
 
+![Demo: the same corner and the same 29% stick tilt, first with the patch, then stock](media/demo.gif)
+
+The same corner with the stick held at the same 29%. With the patch on, the car steers 13%. Stock, it steers 29%. [Full-quality video (MP4, 1080p60)](https://github.com/Diner0l/GTA6-Car-Smooth-Control/releases/download/v1.0.0/GTA6_Car_Smooth_Control_demo.mp4)
+
 | Stick tilt | Steering, stock | Steering, with the patch |
 |---|---|---|
 | 10% | 10% | 4% |
